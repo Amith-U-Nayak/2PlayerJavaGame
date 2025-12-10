@@ -7,9 +7,9 @@ public class practice {
     static Player p1 = new Player(0, 0, 6);
     static Player p2 = new Player(6, 0, 0);
 
-    // ========== LOGIC FUNCTIONS FOR GUI ==========
+   
 
-    // Move player based on GUI direction
+    
     static boolean movePlayerGUI(Player player, char direction) {
 
         int newX = player.x;
@@ -32,10 +32,10 @@ public class practice {
         return false;
     }
 
-    // Wall placement for GUI
+    
     static boolean placeWallGUI(int row, int col, char direction) {
 
-        // bounds check
+        
         if (row < 0 || row >= SIZE || col < 0 || col >= SIZE)
             return false;
 
@@ -61,24 +61,24 @@ public class practice {
         return false;
     }
 
-    // Checks if player can move to a cell
+    
     static boolean isValidMove(int x, int y) {
         return (x >= 0 && x < SIZE &&
                 y >= 0 && y < SIZE &&
                 grid[x][y] == 0);
     }
 
-    // Reset board if needed (GUI can call this later)
+    
     static void resetGame() {
         grid = new int[SIZE][SIZE];
         p1.x = 0; p1.y = 0;
         p2.x = 6; p2.y = 0;
     }
 
-    // ========== PLAYER CLASS (UNCHANGED) ==========
+    
     static class Player {
-        int x, y;          // Current position
-        int boneRow;       // Goal row
+        int x, y;          
+        int boneRow;       
 
         Player(int x, int y, int boneRow) {
             this.x = x;
@@ -87,5 +87,5 @@ public class practice {
         }
     }
 
-    // No main() needed — GUI will run the game
+    
 }
